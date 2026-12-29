@@ -1,20 +1,20 @@
 # Rush Mode for Tactics Ogre: Reborn
 
-Version 2026.12.26.3. Unofficial and free.
+Version 2026.12.28. Unofficial and free.
 
 A run through random battles, played inside the game with its own screens, sounds and rules. You begin with one random unit, and up to twelve of your units fight in a battle later on.
 
 - **Choose your battles.** Three to pick from after every victory, on 244 of the game's maps, each with three bonus objectives.
 - **Choose your rewards.** One of three cards: a unit, equipment, a spell, items or gold. Beaten leaders can join you.
-- **Hundreds of units to roll**, from ordinary soldiers to named characters, in four tiers.
+- **Hundreds of units to roll**, from ordinary soldiers to named characters.
 - **Deneb's Emporium** sells covered cards.
-- **Palace of the Dead** offers 80 challenges for the next battle, with prizes to match.
+- **Palace of the Dead** offers challenges for the next battle, with prizes to match.
 - **Chaos Gate** gives and merges traits, up to three for each unit.
 - **Rivals of Valeria** appear in battles, remember you and come back.
 - **Rush** is the casual run with normal saves. **Iron Mode** keeps one save, has no Retreat in battle, and a lost battle ends the run.
 - You can leave the party formation again in both modes. That does not count as a retreat.
 - **Auto Battle** is there from the first battle of a run.
-- **Rush Options** on the title menu: rivals, throwing units, enemy AI, downhill archers, upgraded generics, a Nightmare in every Palace hand, a Legendary start, unlimited battle rolls.
+- **Rush Options** on the title menu: rivals, throwing units, enemy AI, downhill archers, upgraded generics, random music, a Nightmare in every Palace hand, a Legendary start, unlimited battle rolls.
 
 Also included: **five-speed fast forward** (the game's speed button, F3 normal, F4 5x) and the **Retro Sprite Mod** (F5 sprites, F6 terrain). The game starts with the Reborn sprites.
 
