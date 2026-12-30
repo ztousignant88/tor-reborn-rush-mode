@@ -1,6 +1,6 @@
 # Rush Mode for Tactics Ogre: Reborn
 
-Version 2026.12.29.1. Unofficial and free.
+Version 2026.12.30. Unofficial and free.
 
 A run through random battles, played inside the game with its own screens, sounds and rules. You begin with one random unit, and up to twelve of your units fight in a battle later on.
 
